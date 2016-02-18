@@ -5,7 +5,13 @@ You may add links to readings, and sites below.
 
 ## Inspirational sites
 * [Rafael Rozendaal](http://www.newrafael.com/websites/): Uses browser for experimentation 
+* [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 
 ## Code help
+* htmlschools
+* codeAcademy
 
 ## CSS Frameworks
+* Skeleton
+* Bootstrap
+* Bourbon Neat
