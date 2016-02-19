@@ -7,6 +7,8 @@ More info at http://notices.risd.gd/post/139552643166/code-studio-lecture-series
 
 ## Blogs about web development
 * [A List Apart](alistapart.com): Blog for people who make websites
+* [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
+
 
 ## Inspirational sites
 * [Rafael Rozendaal](http://www.newrafael.com/websites/): Uses browser for experimentation 
