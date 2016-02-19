@@ -15,6 +15,7 @@ More info at http://notices.risd.gd/post/139552643166/code-studio-lecture-series
 * [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 * [Linked by Air](http://linkedbyair.net)
 * [ORG](http://o-r-g.com)
+* Flag font: https://www.scribbletone.com/typefaces/flagsmith
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
