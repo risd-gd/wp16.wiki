@@ -1,4 +1,4 @@
-###Basics 
+##Basics 
 * Syntax: declaration blocks
 * Properties: Units (px,%), Background, Color, Margin, Padding, Border, Width, Height
 * Classes, divs
@@ -13,7 +13,7 @@ Support links are <a href="http://delicious.com/thedesignoffice/risd_fc_web+cssb
 <img src="http://www.javacoffeebreak.com/books/extracts/javanotesv3/c3/checkerboard.gif">
 * Make an 8x8 checkerboard using classes.
 
-###Positioning 
+##Positioning 
 * Absolute, Relative and Fixed Positioning (z-index)
 * View source and Inspector
 
