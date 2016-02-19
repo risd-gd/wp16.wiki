@@ -6,7 +6,7 @@
 * Floats and Clear
 * multiple classes, nesting divs
 
-#### Support links are <a href="http://delicious.com/thedesignoffice/risd_fc_web+cssbasics">here</a>
+Support links are <a href="http://delicious.com/thedesignoffice/risd_fc_web+cssbasics">here</a>
 
 
 #### Exercise
@@ -17,4 +17,4 @@
 * Absolute, Relative and Fixed Positioning (z-index)
 * View source and Inspector
 
-#### Support links are <a href="http://delicious.com/thedesignoffice/webdesign+positioning">here</a>
+Support links are <a href="http://delicious.com/thedesignoffice/webdesign+positioning">here</a>
