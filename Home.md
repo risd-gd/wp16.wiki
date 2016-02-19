@@ -13,8 +13,8 @@ More info at http://notices.risd.gd/post/139552643166/code-studio-lecture-series
 * [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 
 ## Code help
-* htmlschools
-* codeAcademy
+* [HTMLSchools](http://www.w3schools.com/html/)
+* [CodeAcademy](https://www.codecademy.com/)
 
 ## Site starting Points
 <a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
