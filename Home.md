@@ -3,8 +3,7 @@
 Tuesday, Feb 23rd at 7pm. 
 More info at http://notices.risd.gd/post/139552643166/code-studio-lecture-series-travess-smalley
 
-
-You may add links to readings, and sites below.
+>It's a wiki... Edit!
 
 ## Blogs about web development
 * [A List Apart](alistapart.com): Blog for people who make websites
