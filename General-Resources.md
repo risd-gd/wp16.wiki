@@ -11,7 +11,7 @@ You may add links to readings, and sites below.
 * htmlschools
 * codeAcademy
 
-<h3>Starting Points</h3>
+## Site starting Points
 <a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
 <a href="http://html5reset.org">HTML5 Reset</a>: Good clean starting point
 <a href="https://html5boilerplate.com/">HTML5 Boilerplate</a>
@@ -20,11 +20,11 @@ You may add links to readings, and sites below.
 <a href="http://foundation.zurb.com/">Foundation</a>
 Bourbon Neat
 
-<h3>HTML5 tags</h3>
+## HTML5 tags
 <a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
 <a href="http://www.w3schools.com/html/html5_semantic_elements.asp">Semantic tags in HTML5</a>
 
-<h3>CMSes</h3>
+## CMSes
 <a href="http://getkirby.com/">Kirby</a>
 <a href="http://www.siteleaf.com/">SiteLeaf</a>
 <a href="http://www.staceyapp.com/">Stacey</a>
