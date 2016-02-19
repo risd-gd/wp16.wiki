@@ -1,5 +1,5 @@
 ##Basics 
-* CSS Syntax: Declaration blocks
+* CSS Syntax: Selectors, Declaration blocks
 * Properties: Units (px,%), Background, Color, Margin, Padding, Border, Width, Height
 * Classes, divs
 * The natural flow of a page
