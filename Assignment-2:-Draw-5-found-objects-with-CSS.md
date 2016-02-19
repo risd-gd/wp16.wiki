@@ -6,7 +6,7 @@ This assignment asks you to collect objects of your own, whether in your home, a
 
 With CSS3, it is possible to draw non-rectangular shapes right in the browser. You may use any foreground and any background color, but be sure to use only one color for each -- thereby working with form and counterform only. You may stylize (simplify) your original object as needed, but the goal is to make a faithful copy of the object. Consider the perspective that you choose for the object. You are encouraged to plan out your drawings in your F&C course notebook first.
 
-Make five drawings using div tags and css classes. Create an html file for each digital bit, and upload your html files into a post on the class website. Categorize your post to the category <a href="/?cat=9">CSS Found Objects</a>. Place your name in the tile of the post and the names of the objects above or as part of your link.
+Make five drawings using div tags and css classes. Create an html file for each digital bit (use the name of the object as file name), and put them into a folder called "Digital Bits" in your github repo. 
 
 ### Goals for the assignment
 Designing websites starts with structural thinking -- blocking in shapes in the browser. It's the exact same thinking required needed to establish blocks needed to form these drawings. This process demands that you both plan your shapes in advance (by sketching) and adapt them to the reality of what you are able to code and what you see while you are coding.
