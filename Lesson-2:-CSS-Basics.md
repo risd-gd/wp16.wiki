@@ -6,3 +6,7 @@
 * multiple classes, nesting divs
 * Absolute, Relative and Fixed Positioning (z-index)
 * View source and Inspector
+
+### Exercise
+<img src="http://www.javacoffeebreak.com/books/extracts/javanotesv3/c3/checkerboard.gif">
+* Make an 8x8 checkerboard using classes.
