@@ -6,6 +6,11 @@
 * Inline elements: anchor, strong, em, img
 * Inline-block elements: lists (and general layout)
 
+#### Links
+* [HTML Living Standard](https://developers.whatwg.org/)
+* [W3Schools](http://www.w3schools.com/html/html_examples.asp)
+* [The NYTimes with no CSS](http://wd11.johncaserta.info/examples/nytimes.html)
+
 #### Exercise
 * Put together a one page HTML resume in your week 1 folder that has the following:
 1. Name
