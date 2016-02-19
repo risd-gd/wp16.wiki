@@ -10,9 +10,11 @@ More info at http://notices.risd.gd/post/139552643166/code-studio-lecture-series
 * [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
 
 
-## Inspirational sites
+## Inspirational sites/designers
 * [Rafael Rozendaal](http://www.newrafael.com/websites/): Uses browser for experimentation 
 * [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
+* [Linked by Air](http://linkedbyair.net)
+* [ORG](http://o-r-g.com)
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
