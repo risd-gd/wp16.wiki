@@ -7,5 +7,10 @@ Part B: Pull up other people's compositions and bring whichever ones you like (m
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/17SHAPES-580x1024.jpg)
 [See article on Allan on nytimes.com](http://www.nytimes.com/2015/04/17/arts/design/allan-mccollums-one-of-a-kind-shapes-in-for-the-millions-just-for-you.html)
 
+![](http://wp15.risd.gd/wp-content/uploads/2015/02/karel1.jpg)
 ###New properties covered
 * [Mix blend Mode](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode)
+* Overflow
+* Pseudo-classes
+* More on border
+* [rgba](https://24ways.org/2009/working-with-rgba-colour)
