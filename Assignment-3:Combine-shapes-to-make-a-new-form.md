@@ -6,3 +6,6 @@ Part A: Create a square container that is 25% tall (height and width are 25vh) t
 Part B: Pull up other people's compositions and bring whichever ones you like (minimum of 12) into a single document. Make a composition made up of 16 boxes, using solid black or white boxes as desirable. Code the fullscreen composition so that it allows you to entertain as many options as possible. Discover compositions in the code and in the Web Inspector. Finish and commit as a new html file by the end of class.
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/17SHAPES-580x1024.jpg)
 [See article on Allan on nytimes.com](http://www.nytimes.com/2015/04/17/arts/design/allan-mccollums-one-of-a-kind-shapes-in-for-the-millions-just-for-you.html)
+
+###New properties covered
+* [Mix blend Mode](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode)
