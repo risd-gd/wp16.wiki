@@ -10,7 +10,8 @@ Part B: Pull up other people's compositions and bring whichever ones you like (m
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/karel1.jpg)
 ###New properties covered
 * [Mix blend Mode](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode)
-* Overflow
-* Pseudo-classes
+* [Overflow](http://www.w3schools.com/cssref/pr_pos_overflow.asp)
+* [Pseudo-classes](http://www.w3schools.com/css/css_pseudo_classes.asp)
 * More on border
+* [Transform](http://www.w3schools.com/cssref/css3_pr_transform.asp)
 * [rgba](https://24ways.org/2009/working-with-rgba-colour)
