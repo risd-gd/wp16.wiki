@@ -16,6 +16,7 @@ More info at http://notices.risd.gd
 * [Linked by Air](http://linkedbyair.net)
 * [ORG](http://o-r-g.com)
 * Flag font: https://www.scribbletone.com/typefaces/flagsmith
+* So nicely marked up (beautiful html/css): https://pages.github.com/
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
@@ -23,20 +24,20 @@ More info at http://notices.risd.gd
 * [CSS Basics](https://thecssworkshop.com/css-basics)
 
 ## Site starting Points
-<a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
-<a href="http://html5reset.org">HTML5 Reset</a>: Good clean starting point
-<a href="https://html5boilerplate.com/">HTML5 Boilerplate</a>
-<a href="http://getbootstrap.com/">Twitter Bootstrap</a>
-<a href="http://getskeleton.com/">Skeleton</a>: Good clean grid framework
-<a href="http://foundation.zurb.com/">Foundation</a>
-Bourbon Neat
+* <a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
+* <a href="http://html5reset.org">HTML5 Reset</a>: Good clean starting point
+* <a href="https://html5boilerplate.com/">HTML5 Boilerplate</a>
+* <a href="http://getbootstrap.com/">Twitter Bootstrap</a>
+* <a href="http://getskeleton.com/">Skeleton</a>: Good clean grid framework
+* <a href="http://foundation.zurb.com/">Foundation</a>
+* Bourbon Neat
 
 ## HTML5 tags
-<a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
-<a href="http://www.w3schools.com/html/html5_semantic_elements.asp">Semantic tags in HTML5</a>
+* <a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
+* <a href="http://www.w3schools.com/html/html5_semantic_elements.asp">Semantic tags in HTML5</a>
 
 ## CMSes
-<a href="http://getkirby.com/">Kirby</a>
-<a href="http://www.siteleaf.com/">SiteLeaf</a>
-<a href="http://www.staceyapp.com/">Stacey</a>
-<a href="http://www.webhook.com/">Webhook</a>
+* <a href="http://getkirby.com/">Kirby</a>
+* <a href="http://www.siteleaf.com/">SiteLeaf</a>
+* <a href="http://www.staceyapp.com/">Stacey</a>
+* <a href="http://www.webhook.com/">Webhook</a>
