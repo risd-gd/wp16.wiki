@@ -22,6 +22,7 @@ More info at http://notices.risd.gd
 * [HTMLSchools](http://www.w3schools.com/html/)
 * [CodeAcademy](https://www.codecademy.com/)
 * [CSS Basics](https://thecssworkshop.com/css-basics)
+* [Responsive previewer](https://design.google.com/articles/introducing-resizer/)
 
 ## Site starting Points
 * <a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
