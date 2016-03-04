@@ -1,5 +1,7 @@
 <p>The term &#8220;responsive design&#8221; refers to a website&#8217;s ability to change layout and shape when seen on different sized browsers or platforms. This shift in layout takes quite a bit of planning and thought. </p>
-<p>This assignment asks you to create a work that plays with this concept of responsiveness. Make a work that shifts and alters its composition based on the viewport of the browser. You may also introduce interactivity and interactions within the browser itself. However, the focus of the assignment is to make three distinct compositions using the same HTML and media queries. How can you activate/animate/create unexpected changes in those states, as if your perspective is changing in the 3D space</p>
+<p>This assignment asks you to create a work that plays with this concept of responsiveness. Make 5 web pages that shifts and alters its composition based on the viewport of the browser. You may also introduce interactivity and interactions within the browser itself. However, the focus of the assignment is to make three distinct compositions using the same HTML and media queries. How can you activate/animate/create unexpected changes in those states, as if your perspective is changing in the 3D space</p>
+
+Save the files as mediaquery1.html, mediaquery2.html, etc.
 
 <h3>Example</h3>
 <ul><li><a href="http://db13.charrette.ws/wp-content/uploads/2013/09/media.html">Media query</a></li>
