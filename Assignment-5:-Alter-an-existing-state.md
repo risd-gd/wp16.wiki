@@ -10,10 +10,10 @@ Make a simple shape and allow the user to change the default relationship in som
 Title your compositions using the type of relationship that you’re working with. Upload your work to the website and categorize as 5: Shifts in relations.
 
 ### References
-[Facebook animation](http://facebook.github.io/origami/)
-[Google Material Design: Animation](https://www.google.com/design/spec/animation/authentic-motion.html)
-["The Role of Decorative Animations in Web Design"](http://www.printmag.com/web-design/the-role-of-decorative-animations-in-web-design/)
-[Animate.css](https://daneden.github.io/animate.css/)
+* [Facebook animation](http://facebook.github.io/origami/)
+* [Google Material Design: Animation](https://www.google.com/design/spec/animation/authentic-motion.html)
+* ["The Role of Decorative Animations in Web Design"](http://www.printmag.com/web-design/the-role-of-decorative-animations-in-web-design/)
+* [Animate.css](https://daneden.github.io/animate.css/)
 
 ### Interactions examples
 <ul>
