@@ -24,6 +24,8 @@ Title your compositions using the type of relationship that you’re working wit
 <li><a href='http://fc12.johncaserta.info/wp-content/uploads/2012/09/animations.html'>Animations</a></li>
 <li><a href='https://robots.thoughtbot.com/css-animation-for-beginners'>Animations overview</a></li>
 </ul>
+* [Coordination](http://fc12.johncaserta.info/wp-content/uploads/2012/09/coordination.html)
+
 
 ### CSS Properties introduced
 <ul>
