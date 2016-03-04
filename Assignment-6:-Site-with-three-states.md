@@ -7,4 +7,3 @@
 <li><a href="https://css-tricks.com/css-media-queries/">More on media queries</a></li>
 </ul>
 
-<h3><a href="https://delicious.com/thedesignoffice/responsive">Links about &#8220;responsive design&#8221;</a></h3>
