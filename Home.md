@@ -5,9 +5,12 @@ More info at http://notices.risd.gd
 
 >It's a wiki... Edit!
 
-## Blogs about web development
+## Blogs/Resources about web development
 * [A List Apart](alistapart.com): Blog for people who make websites
 * [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
+* Jeffrey Zeldman's blog http://zeldman.com
+* Article about "Content Display Patterns" http://danielmall.com/articles/content-display-patterns/
+* Way to organize your "atoms" http://patternlab.io/
 
 
 ## Inspirational sites/designers
