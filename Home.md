@@ -18,6 +18,7 @@ More info at http://notices.risd.gd
 * Flag font: https://www.scribbletone.com/typefaces/flagsmith
 * So nicely marked up (beautiful html/css): https://pages.github.com/
 * [Font made from CSS](http://yusugomori.com/projects/css-sans/fonts)
+* Fixed text with images flowing on top. http://raphaelbastide.com/diff/
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
