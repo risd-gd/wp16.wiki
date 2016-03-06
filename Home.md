@@ -43,6 +43,9 @@ More info at http://notices.risd.gd
 * <a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
 * <a href="http://www.w3schools.com/html/html5_semantic_elements.asp">Semantic tags in HTML5</a>
 
+## Webfonts
+* https://fontlibrary.org/en/font/hk-grotesk#HK Grotesk-Medium
+
 ## CMSes
 * <a href="http://getkirby.com/">Kirby</a>
 * <a href="http://www.siteleaf.com/">SiteLeaf</a>
