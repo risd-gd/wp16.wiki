@@ -1,8 +1,3 @@
-## Newsy stuff
-####See Jurg Lehni
-Tuesday, March 1st at 5:30pm. 
-More info at http://notices.risd.gd
-
 >It's a wiki... Edit!
 
 ## Blogs/Resources about web development
