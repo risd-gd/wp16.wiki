@@ -11,6 +11,7 @@ More info at http://notices.risd.gd
 * Jeffrey Zeldman's blog http://zeldman.com
 * Article about "Content Display Patterns" http://danielmall.com/articles/content-display-patterns/
 * Way to organize your "atoms" http://patternlab.io/
+* Jeremy Keith is a smart guy: http://adactio.com/
 
 
 ## Inspirational sites/designers
