@@ -21,4 +21,6 @@ Flex is replacing floats as primary layout tool. Start from John's Flex framewor
 ### Assignment 13: Data-rich
 Use gridspree.io to connect Google Sheets to a web page
 
+### Assignment 14: Alter theme css
+Set up a website on Cargo Collective. Edit the CSS to make it your own.
 
