@@ -19,6 +19,8 @@
 * [Font made from CSS](http://yusugomori.com/projects/css-sans/fonts)
 * Fixed text with images flowing on top. http://raphaelbastide.com/diff/
 * http://davidrudnick.org/links/
+* http://www.laurelhalo.com/
+* http://naturelab.risd.edu/
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
