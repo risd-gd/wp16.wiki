@@ -7,7 +7,7 @@
 * Article about "Content Display Patterns" http://danielmall.com/articles/content-display-patterns/
 * Way to organize your "atoms" http://patternlab.io/
 * Jeremy Keith is a smart guy: http://adactio.com/
-
+* https://www.w3.org/People/Berners-Lee/Kids.html#invent
 
 ## Inspirational sites/designers
 * [Rafael Rozendaal](http://www.newrafael.com/websites/): Uses browser for experimentation 
