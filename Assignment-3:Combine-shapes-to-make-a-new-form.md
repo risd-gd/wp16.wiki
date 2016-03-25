@@ -1,9 +1,9 @@
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/worksheet.jpeg)
-Part A: Create a square container that is 25% tall (height and width are 25vh) that holds a your shape. Your shape may be one element or several, but it should be completely nested inside your container div and be black and white. Make sure your classes are unique (use your name, etc.). Avoid absolute positioning (unless you can code it so it works on other parts of a webpage). Use unique class names and save as yourname_3a.html in your folder. Commit and sync. Take no more than 30 minutes
+Part A: Create a 300px square container that holds a shape. Your shape may be one element or several, but it should be completely nested inside your container div. Make sure your classes are unique (use your name, etc.). Avoid absolute positioning (unless you can code it so it works on other parts of a webpage). Use unique class names and save as yourname_3a.html in your folder. Commit and sync. Take no more than 30 minutes
 
 <!- – Break – ->
 
-Part B: Pull up other people's compositions and bring whichever ones you like (minimum of 12) into a single document. Make a composition made up of 16 boxes, using solid black or white boxes as desirable. Code the fullscreen composition so that it allows you to entertain as many options as possible. Discover compositions in the code and in the Web Inspector. Finish and commit as a new html file by the end of class.
+Part B: Pull up other people's compositions and bring whichever ones you like (minimum of 4) into a single document. Make a composition made up of 16 boxes, using solid black or white boxes as desirable. Code the fullscreen composition so that it allows you to entertain as many options as possible. Discover compositions in the code and in the Web Inspector. Finish and commit as a new html file by the end of class.
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/17SHAPES-580x1024.jpg)
 [See article on Allan on nytimes.com](http://www.nytimes.com/2015/04/17/arts/design/allan-mccollums-one-of-a-kind-shapes-in-for-the-millions-just-for-you.html)
 
