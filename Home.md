@@ -24,6 +24,7 @@
 
 ##Reading
 * http://blogs.walkerart.org/design/2016/03/24/material-rob-giampietro-amber-bravo-google-design
+* Hmmm ... https://eyeondesign.aiga.org/whats-the-difference-between-ux-ui-design/
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
