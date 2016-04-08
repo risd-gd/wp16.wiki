@@ -34,6 +34,7 @@
 * [CSS Basics](https://thecssworkshop.com/css-basics)
 * [Responsive previewer](https://design.google.com/articles/introducing-resizer/)
 * [Working with SVG](https://github.com/blog/2112-delivering-octicons-with-svg)
+* Try Masonry http://masonry.desandro.com/
 
 ## Site starting Points
 * <a href="http://wp15.risd.gd/wp-content/uploads/2015/03/starting_point.zip">Start Here</a>
