@@ -13,6 +13,7 @@ Title your compositions using the type of relationship that you’re working wit
 * [Google Material Design: Animation](https://www.google.com/design/spec/animation/authentic-motion.html)
 * ["The Role of Decorative Animations in Web Design"](http://www.printmag.com/web-design/the-role-of-decorative-animations-in-web-design/)
 * [Animate.css](https://daneden.github.io/animate.css/)
+* http://multifesto.2x4.org/
 
 ### Interactions examples
 <ul>
