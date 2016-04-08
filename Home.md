@@ -21,6 +21,8 @@
 * http://davidrudnick.org/links/
 * http://www.laurelhalo.com/
 * http://naturelab.risd.edu/
+* http://www.harvardartmuseums.org/
+* http://www.ynkim.com/
 
 ##Reading
 * http://blogs.walkerart.org/design/2016/03/24/material-rob-giampietro-amber-bravo-google-design
