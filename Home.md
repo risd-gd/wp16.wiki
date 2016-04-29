@@ -51,6 +51,9 @@
 ## HTML5 tags
 * <a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
 * <a href="http://www.w3schools.com/html/html5_semantic_elements.asp">Semantic tags in HTML5</a>
+* Mix Blend Mode: https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode
+* Nth-Child http://nthmaster.com/
+
 
 ## Webfonts
 * https://fontlibrary.org/en/font/hk-grotesk#HK Grotesk-Medium
