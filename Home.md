@@ -25,6 +25,7 @@
 * http://www.ynkim.com/
 
 ##Reading
+* https://www.ted.com/talks/roman_mars_why_city_flags_may_be_the_worst_designed_thing_you_ve_never_noticed?language=en#t-439524
 * http://blogs.walkerart.org/design/2016/03/24/material-rob-giampietro-amber-bravo-google-design
 * Hmmm ... https://eyeondesign.aiga.org/whats-the-difference-between-ux-ui-design/
 
