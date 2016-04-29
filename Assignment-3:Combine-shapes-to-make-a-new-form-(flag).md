@@ -1,3 +1,7 @@
+Sessions 3:
+Make a shape, commit and sync the shape, then make 5 flags from other people's shapes.
+
+Sessions 1 and 2:
 ![](http://wp15.risd.gd/wp-content/uploads/2015/02/worksheet.jpeg)
 Part A: Create a 300px square container that holds a shape. Your shape may be one element or several, but it should be completely nested inside your container div. Make sure your classes are unique (use your name, etc.). Avoid absolute positioning (unless you can code it so it works on other parts of a webpage). Use unique class names and save as yourname_3a.html in your folder. Commit and sync. Take no more than 30 minutes
 
