@@ -59,6 +59,7 @@
 * https://fontlibrary.org/en/font/hk-grotesk#HK Grotesk-Medium
 * http://usemodify.com/
 * https://www.theleagueofmoveabletype.com/
+* Cooper Hewitt the typeface http://www.cooperhewitt.org/open-source-at-cooper-hewitt/cooper-hewitt-the-typeface-by-chester-jenkins/
 
 ## CMSes
 * <a href="http://getkirby.com/">Kirby</a>
