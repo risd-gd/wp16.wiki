@@ -47,6 +47,7 @@
 * <a href="http://getskeleton.com/">Skeleton</a>: Good clean grid framework
 * <a href="http://foundation.zurb.com/">Foundation</a>
 * Bourbon Neat
+* GitHub Pages: https://pages.github.com/
 
 ## HTML5 tags
 * <a href="http://diveintohtml5.info/semantics.html">Overview of newer HTML tags</a>
