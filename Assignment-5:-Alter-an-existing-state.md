@@ -2,6 +2,10 @@ We’ll look at the latest in CSS3 properties, that allow animation and movement
 
 Websites today are often designed with these subtle shifts in elements. We’ll be making more drastic moves, making the animations and interactions a primary part of our experiments. Start on the below assignment after taking some time in class today to get used to how these interactive elements work.
 
+Session 3:
+Alter the arrangement of elements of your flag compositions. Animate elements, make them go away, and more.
+
+Sessions 1 and 2:
 Make a simple shape and allow the user to change the default relationship in some way. Choose just one type of relationship from Leborg’s chapter for each composition. More than one relationship may occur through your investigation of the one concept.
 [Christian Leborg: Relations](http://fc12.johncaserta.info/wp-content/uploads/2012/09/relations.pdf)
 [Christian Leborg: Activities](http://fc12.johncaserta.info/wp-content/uploads/2012/09/active.pdf)
