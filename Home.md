@@ -29,6 +29,7 @@
 * https://www.ted.com/talks/roman_mars_why_city_flags_may_be_the_worst_designed_thing_you_ve_never_noticed?language=en#t-439524
 * http://blogs.walkerart.org/design/2016/03/24/material-rob-giampietro-amber-bravo-google-design
 * Hmmm ... https://eyeondesign.aiga.org/whats-the-difference-between-ux-ui-design/
+* Brutalist Websites https://www.washingtonpost.com/news/the-intersect/wp/2016/05/09/the-hottest-trend-in-web-design-is-intentionally-ugly-unusable-sites/
 
 ## Code help
 * [HTMLSchools](http://www.w3schools.com/html/)
