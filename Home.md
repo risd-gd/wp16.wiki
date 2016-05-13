@@ -24,6 +24,8 @@
 * http://www.harvardartmuseums.org/
 * http://www.ynkim.com/
 * http://www.flagsmithfont.com/manual.html
+* http://ryder-ripps.com/
+* http://jessicasvendsen.com/
 
 ##Reading
 * https://www.ted.com/talks/roman_mars_why_city_flags_may_be_the_worst_designed_thing_you_ve_never_noticed?language=en#t-439524
