@@ -7,7 +7,7 @@ Create a webpage that uses two different fonts. One served from Google Fonts and
 Design the navigation for a website. Choose the website. You may want some fake content to show whether it scrolls off or stays fixed.
 
 ### Assignment 9: Binder
-Set up a webpage using This is Our Work's Binder template. http://thisisourwork.net/binder-web-template/
+Set up a webpage using This is Our Work's Binder template. The challenge here is as much about webhosting and learning how to install/customize an template. http://thisisourwork.net/binder-web-template/
 
 ### Assignment 10: Collect your work on a single webpage
 Link to your work on gh-pages. Figure out what the URL is to your work and set up an index.html file in your home directory
