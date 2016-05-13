@@ -9,5 +9,6 @@ http://www.slideshare.net/johncaserta/process-lo2?ref=
 * Tumblr http://do-lm.tumblr.com/
 
 ### Prototyping tools
-https://design.google.com/videos/prototyping-2015/
-https://www.are.na/john-caserta/_tools--7
+* https://design.google.com/videos/prototyping-2015/
+* https://www.are.na/john-caserta/_tools--7
+* What Editorial Design for Screen learned: http://ed-ex.github.io/pages/04-19/index.html
